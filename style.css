@@ -1,0 +1,76 @@
+body
+{
+    font-family:'open sans',sans-serif;
+
+}
+.div1
+{
+    height: 50px;
+    width: 30%;
+    background-color: blue;
+    border: 3px solid red;
+    padding: 40px;
+    margin: 100px auto;
+    box-shadow: -5px 10px 10px orange;
+    overflow: auto;
+    float: left;
+}
+.p1
+{
+    height: 50px;
+    width: 50%;
+    background-color: beige;
+    border-width: 2px;
+    border-style: solid;
+    border-color: brown;
+    border-bottom-right-radius:30px;
+    padding-top: 20px;
+    box-shadow: 6px -5px 8px yellow;
+    overflow: auto;
+}
+.p3{
+    display: inline-block;
+    width: 65%;  
+}
+.p2
+{
+    clear: both;
+}
+#id1
+{
+    height:100px;
+    background-color: blueviolet;
+    border: 5px solid blue;
+    margin: 50px auto;
+    float: right;
+    left: 30%;
+    right: 30%;
+    text-align: center;
+}
+thead,tfoot
+{
+    
+   background-color: aqua
+}
+tbody{
+    background-color: rgba(160, 17, 17, 0.731);
+}
+
+table
+{
+   border-collapse: collapse;
+   
+}
+td,th
+{
+   border: 1px solid black;
+   padding: 10px;
+}
+.impaire
+{
+   background-color: aqua;
+}
+.paire
+{
+    background-color: blue;
+}
